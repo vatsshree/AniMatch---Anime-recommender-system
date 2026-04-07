@@ -1,0 +1,113 @@
+# 🎬 AniMatch AI — Hybrid Anime Recommendation System
+
+AniMatch AI is a smart anime recommendation system that suggests anime using a hybrid approach combining machine learning and rule-based filtering. It analyzes content similarity, genre alignment, studio preferences, and ratings to deliver accurate and diverse recommendations.
+
+---
+
+## 🚀 Features
+
+* 🔍 Content-Based Filtering using cosine similarity
+* 🎯 Hybrid recommendation engine (ML + genre + studio + rating)
+* ⭐ High-rated recommendation mode
+* 🔄 Diversified recommendations (different studios)
+* 🎛️ Interactive UI built with Streamlit
+* 🖼️ Anime posters fetched via Jikan API
+* ⚡ Fast performance using precomputed similarity
+
+---
+
+## 🧠 How It Works
+
+The system uses a weighted hybrid approach:
+
+* Content Similarity (50%) — cosine similarity on genre, type, and rating
+* Genre Matching (30%) — overlap of anime genres
+* Studio Matching (10%) — same production studio
+* Rating Boost (10%) — prioritizes higher-rated anime
+
+This ensures a balance between relevance, diversity, and quality.
+
+---
+
+## 🛠️ Tech Stack
+
+* Python
+* Pandas, NumPy
+* Scikit-learn
+* Streamlit
+* Requests (API integration)
+
+---
+
+## 📁 Project Structure
+
+anime-recommender/
+│
+├── app/
+│   └── streamlit_app.py      # Frontend (UI)
+│
+├── src/
+│   └── recommender.py        # Core logic
+│
+├── data/
+│   └── anime.csv             # Dataset
+│
+├── models/                   # (optional) saved models
+├── notebooks/                # (optional) experiments
+│
+├── requirements.txt
+└── README.md
+
+---
+
+## ▶️ How to Run
+
+1. Clone the repository
+   git clone https://github.com/your-username/anime-recommender.git
+   cd anime-recommender
+
+2. Create virtual environment
+   python -m venv venv
+   venv\Scripts\activate
+
+3. Install dependencies
+   pip install -r requirements.txt
+
+4. Run the app
+   streamlit run app/streamlit_app.py
+
+---
+
+## 📸 Demo
+
+(Add screenshots of your app here)
+
+---
+
+## 💡 Learning Outcomes
+
+* Built a hybrid recommendation system
+* Learned feature engineering and similarity metrics
+* Integrated ML model with frontend UI
+* Used APIs for real-time enhancements
+
+---
+
+## 🔮 Future Improvements
+
+* User login & personalization
+* Collaborative filtering
+* Deployment (Streamlit Cloud / AWS)
+* Better ranking optimization
+
+---
+
+## 🤝 Contributing
+
+Feel free to fork and improve the project.
+
+---
+
+## 📬 Connect
+
+If you liked this project, feel free to connect with me on LinkedIn!
